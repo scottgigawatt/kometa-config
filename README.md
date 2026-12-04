@@ -25,15 +25,32 @@ Personal Plex collections, custom overlays, playlists, and artwork for [Kometa](
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/scottgigawatt/kometa-config?label=Streaming%20Rights&amp;style=flat&amp;logo=apache&amp;logoColor=white&amp;color=D7263D&amp;labelColor=D7263D" alt="License" /></a>
-  <a href="https://github.com/scottgigawatt/kometa-config/commits/main"><img src="https://img.shields.io/github/last-commit/scottgigawatt/kometa-config?label=Last%20Rerun&amp;style=flat&amp;logo=git&amp;logoColor=white&amp;color=C45100&amp;labelColor=C45100" alt="Last Commit" /></a>
-  <a href="https://github.com/scottgigawatt/kometa-config"><img src="https://img.shields.io/github/repo-size/scottgigawatt/kometa-config?label=Box%20Set%20Size&amp;style=flat&amp;logo=github&amp;logoColor=white&amp;color=8C6900&amp;labelColor=8C6900" alt="Repo Size" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config/releases/latest"><img src="https://img.shields.io/github/release-date/scottgigawatt/kometa-config?label=Release%20date&amp;style=flat&amp;logo=github&amp;logoColor=white&amp;color=D7263D&amp;labelColor=D7263D" alt="Date of latest release" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config/compare"><img src="https://img.shields.io/github/commits-since/scottgigawatt/kometa-config/latest/main?label=Since%20latest%20cut&amp;style=flat&amp;logo=git&amp;logoColor=white&amp;sort=semver&amp;color=C74B09&amp;labelColor=C74B09" alt="Commits on main since latest release" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config/commits/main"><img src="https://img.shields.io/github/last-commit/scottgigawatt/kometa-config?label=Last%20Rerun&amp;style=flat&amp;logo=git&amp;logoColor=white&amp;color=9C6200&amp;labelColor=9C6200" alt="Last Commit" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/scottgigawatt/kometa-config/actions/workflows/validate-pr.yml"><img src="https://img.shields.io/github/actions/workflow/status/scottgigawatt/kometa-config/validate-pr.yml?branch=main&amp;label=Validation&amp;style=flat&amp;logo=githubactions&amp;logoColor=white&amp;color=16823B&amp;labelColor=16823B" alt="Validation on main" /></a>
-  <a href="https://github.com/scottgigawatt/kometa-config/actions/workflows/codeql-actions.yml"><img src="https://img.shields.io/github/actions/workflow/status/scottgigawatt/kometa-config/codeql-actions.yml?branch=main&amp;label=CodeQL&amp;style=flat&amp;logo=githubactions&amp;logoColor=white&amp;color=116DB4&amp;labelColor=116DB4" alt="CodeQL on main" /></a>
-  <a href="https://www.bestpractices.dev/projects/14948"><img src="https://img.shields.io/cii/summary/14948?label=OpenSSF%20Best%20Practices&amp;style=flat&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyIDMgNnY2YzAgNSA0IDggOSAxMCA1LTIgOS01IDktMTBWNnptLTEgMTQtNC00IDItMiAyIDIgNC00IDIgMnoiLz48L3N2Zz4%3D&amp;logoColor=white&amp;color=7C3BB3&amp;labelColor=7C3BB3" alt="OpenSSF Best Practices: passing" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config/graphs/commit-activity"><img src="https://img.shields.io/github/commit-activity/y/scottgigawatt/kometa-config?label=Rerun%20activity&amp;style=flat&amp;logo=git&amp;logoColor=white&amp;color=6B7400&amp;labelColor=6B7400" alt="Commits during the past year" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config/issues"><img src="https://img.shields.io/github/issues/scottgigawatt/kometa-config?label=Open%20plot%20holes&amp;style=flat&amp;logo=github&amp;logoColor=white&amp;color=387F19&amp;labelColor=387F19" alt="Open GitHub issues" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed/scottgigawatt/kometa-config?label=Closed%20plot%20holes&amp;style=flat&amp;logo=github&amp;logoColor=white&amp;color=10824A&amp;labelColor=10824A" alt="Closed GitHub issues" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/scottgigawatt/kometa-config/pulls?q=is%3Apr+is%3Aclosed"><img src="https://img.shields.io/github/issues-pr-closed/scottgigawatt/kometa-config?label=Finished%20cuts&amp;style=flat&amp;logo=github&amp;logoColor=white&amp;color=008177&amp;labelColor=008177" alt="Closed GitHub pull requests" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/scottgigawatt/kometa-config?label=Streaming%20Rights&amp;style=flat&amp;logo=apache&amp;logoColor=white&amp;color=007D9C&amp;labelColor=007D9C" alt="License" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config/tree/main"><img src="https://img.shields.io/github/languages/code-size/scottgigawatt/kometa-config?label=Script%20size&amp;style=flat&amp;logo=github&amp;logoColor=white&amp;color=2A58C1&amp;labelColor=2A58C1" alt="Repository code size" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/scottgigawatt/kometa-config"><img src="https://img.shields.io/github/repo-size/scottgigawatt/kometa-config?label=Box%20Set%20Size&amp;style=flat&amp;logo=github&amp;logoColor=white&amp;color=483FBB&amp;labelColor=483FBB" alt="Repo Size" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config/actions/workflows/validate-pr.yml"><img src="https://img.shields.io/github/actions/workflow/status/scottgigawatt/kometa-config/validate-pr.yml?branch=main&amp;label=Validation&amp;style=flat&amp;logo=githubactions&amp;logoColor=white&amp;color=6A3AB4&amp;labelColor=6A3AB4" alt="Validation on main" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config/actions/workflows/codeql-actions.yml"><img src="https://img.shields.io/github/actions/workflow/status/scottgigawatt/kometa-config/codeql-actions.yml?branch=main&amp;label=CodeQL&amp;style=flat&amp;logo=githubactions&amp;logoColor=white&amp;color=8D34AC&amp;labelColor=8D34AC" alt="CodeQL on main" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.bestpractices.dev/projects/14948"><img src="https://img.shields.io/cii/summary/14948?label=OpenSSF%20Best%20Practices&amp;style=flat&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyIDMgNnY2YzAgNSA0IDggOSAxMCA1LTIgOS01IDktMTBWNnptLTEgMTQtNC00IDItMiAyIDIgNC00IDIgMnoiLz48L3N2Zz4%3D&amp;logoColor=white&amp;color=AC2A97&amp;labelColor=AC2A97" alt="OpenSSF Best Practices: passing" /></a>
+  <a href="https://github.com/scottgigawatt/kometa-config"><img src="https://img.shields.io/badge/dynamic/xml?label=Guest%20stars&amp;style=flat&amp;logo=github&amp;logoColor=white&amp;url=https%3A%2F%2Fvisitor-badge.laobi.icu%2Fbadge%3Fpage_id%3Dscottgigawatt.kometa-config&amp;query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D&amp;color=C72975&amp;labelColor=C72975" alt="Cached visitor-badge request count, not unique visitors" /></a>
 </p>
 
 <p align="center">─── ⛧ ───</p>
