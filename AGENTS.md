@@ -49,6 +49,8 @@ Do not read, print, diff, or stage `.secrets/` content while performing unrelate
 
 ## Formatting, YAML, and comments
 
+Preserve the file header, explanatory comments, section order, and spacing when editing configuration. In `.editorconfig`, place a plain-English purpose comment immediately above `root = true` and each settings block. Frame it with a bare `#` line above and below, and leave one blank line between blocks. Group matching settings when the comment explains every file type or exception it covers. When consolidating sections, retain the reasons documented in the original comments and compare the result with the pre-change file.
+
 Follow `.editorconfig` and checked-in linter configurations: UTF-8, LF line endings, a final newline, two-space YAML and Markdown indentation, four-space Python and shell indentation, and literal tabs in Make recipes. Avoid trailing whitespace except intentional Markdown hard breaks. Keep one logical definition per block and preserve meaningful ordering. Do not run an unconstrained formatter across Kometa YAML; key ordering and nearby comments are part of the maintainability of these files.
 
 Comments use concise plain English and explain intent, ownership, scheduling, external-source choices, or Plex side effects. Do not comment obvious syntax. Project-owned top-of-file headers must use the exact license line `SPDX-License-Identifier: Apache-2.0` within the established copyright, filename, and purpose header. Preserve the existing comment syntax, indentation, blank lines, comment-only separator lines, copyright notices, and filename/purpose summaries when replacing the license line. New project-owned files use the same header structure.
