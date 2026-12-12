@@ -15,7 +15,7 @@ collections:
   #
   # These definitions update the server pre-roll setting, not a visible collection.
   #
-  Weekly:
+  Weekdays:
     build_collection: false
     server_preroll: |
       /volume1/plex/prerolls/weekly/01.mp4;
@@ -47,7 +47,19 @@ collections:
       /volume1/plex/prerolls/weekly/27.mp4;
       /volume1/plex/prerolls/weekly/28.mp4;
       /volume1/plex/prerolls/weekly/29.mp4;
-      /volume1/plex/prerolls/weekly/30.mp4;
+      /volume1/plex/prerolls/weekly/30.mp4
+
+    #
+    # Use the ordinary rotation only between seasonal windows.
+    #
+    schedule: all[range(03/01-03/21|04/26-05/31|07/01-09/15), weekly(monday|tuesday|wednesday|thursday|friday)]
+
+  #
+  # Give ordinary weekends a separate pool from the existing clips.
+  #
+  Weekends:
+    build_collection: false
+    server_preroll: |
       /volume1/plex/prerolls/weekly/31.mp4;
       /volume1/plex/prerolls/weekly/32.mp4;
       /volume1/plex/prerolls/weekly/33.mp4;
@@ -58,12 +70,7 @@ collections:
       /volume1/plex/prerolls/weekly/38.mp4;
       /volume1/plex/prerolls/weekly/39.mp4;
       /volume1/plex/prerolls/weekly/40.mp4
-
-    #
-    # Keep the regular rotation outside the Easter, Pride, and fall holiday windows.
-    # Use a single range expression supported by both Kometa and its editor schema.
-    #
-    schedule: range(03/01-03/21|04/26-05/31|07/01-09/15)
+    schedule: all[range(03/01-03/21|04/26-05/31|07/01-09/15), weekly(saturday|sunday)]
 
   New Year:
     build_collection: false

@@ -3,7 +3,7 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 #
-# oscars.yml: Build Oscar winners from IMDb ceremony records.
+# oscars.yml: Build Oscar winners and nominees from IMDb ceremony records.
 #
 
 #
@@ -36,6 +36,22 @@ templates:
       event_id: ev0000003  # Academy Awards, USA
       event_year: <<key>>
       winning: true
+    schedule: range(01/01-04/01)
+
+  #
+  # Browse nominated films across categories, including the winners after the ceremony.
+  #
+  oscar_nominees:
+    summary: "The films that made the Oscar ballot, ready for your own awards-night vote. 🗳️"
+    sort_title: "!130_<<collection_name>>"
+    collection_order: title.asc
+    run_definition: movie
+    file_poster: /config/assets/posters/award/oscars/nomination.jpg
+    sync_mode: sync
+    imdb_award:
+      event_id: ev0000003  # Academy Awards, USA
+      event_year: <<key>>
+      winning: false
     schedule: range(01/01-04/01)
 
 collections:
@@ -121,3 +137,16 @@ dynamic_collections:
         default: oscars_year
       dynamic:
         default: true
+
+  #
+  # Label the shelf by ceremony year and retire it when the next ceremony is indexed.
+  #
+  Oscars Nominees:
+    type: imdb_awards
+    sync: true
+    data:
+      event_id: ev0000003  # Academy Awards, USA
+      starting: latest
+      ending: latest
+    title_format: Oscars Nominees <<key_name>>
+    template: oscar_nominees

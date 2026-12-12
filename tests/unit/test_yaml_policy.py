@@ -319,7 +319,8 @@ class YamlPolicyTests(unittest.TestCase):
         self.assertEqual(
             set(source["collections"]),
             {
-                "Weekly",
+                "Weekdays",
+                "Weekends",
                 "New Year",
                 "Black History Month",
                 "Valentine's Day",
@@ -335,13 +336,22 @@ class YamlPolicyTests(unittest.TestCase):
                 self.assertIsInstance(definition["schedule"], str)
                 self.assertTrue(definition["server_preroll"])
 
+        weekdays = source["collections"]["Weekdays"]["server_preroll"]
+        weekends = source["collections"]["Weekends"]["server_preroll"]
+        self.assertEqual(
+            [clip.strip() for pool in (weekdays, weekends) for clip in pool.split(";")],
+            [f"/volume1/plex/prerolls/weekly/{index:02}.mp4" for index in range(1, 41)],
+        )
+
     def test_preroll_calendar(self) -> None:
         """Check the complete annual rotation using Kometa's actual scheduler."""
         source = self.yaml.load(
             (self.root / "movies/seasonal-pre-rolls.yml").read_text()
         )
+        ordinary_windows = ((301, 321), (426, 531), (701, 915))
         windows = {
-            "Weekly": ((301, 321), (426, 531), (701, 915)),
+            "Weekdays": ordinary_windows,
+            "Weekends": ordinary_windows,
             "New Year": ((101, 115), (1226, 1231)),
             "Black History Month": ((201, 209), (215, 228)),
             "Valentine's Day": ((210, 214),),
@@ -359,6 +369,10 @@ class YamlPolicyTests(unittest.TestCase):
                     expected = any(
                         start <= date_number <= end for start, end in windows[name]
                     )
+                    if name == "Weekdays":
+                        expected = expected and day.weekday() < 5
+                    elif name == "Weekends":
+                        expected = expected and day.weekday() >= 5
                     try:
                         util.schedule_check("schedule", definition["schedule"], day, 5)
                         actual = True

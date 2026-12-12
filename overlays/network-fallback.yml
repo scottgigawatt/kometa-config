@@ -3,7 +3,7 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 #
-# network-fallback.yml: Provider corner artwork when no later provider overlay matches.
+# network-fallback.yml: Provider corners where local Defaults artwork is unavailable.
 #
 
 overlays:
@@ -32,3 +32,27 @@ overlays:
     overlay:
       name: crave
       file: config/overlays/network-top-left/Crave.png
+
+  #
+  # Render a text badge for Tubi's network tag using Kometa's bundled font.
+  #
+  tubi:
+    ignore_blank_results: true
+    suppress_overlays: plex
+    plex_search:
+      validate: false
+      all:
+        network: tubi
+    overlay:
+      name: text(Tubi)
+      group: networks
+      weight: 11
+      font_size: 42
+      font_color: "#FFFFFF"
+      back_color: "#211A45"
+      back_radius: 16
+      back_padding: 16
+      horizontal_align: left
+      horizontal_offset: 24
+      vertical_align: top
+      vertical_offset: 24

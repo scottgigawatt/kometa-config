@@ -380,6 +380,46 @@ class CollectionSourceTests(unittest.TestCase):
                 self.assertEqual(set(award["category_filter"]), categories)
         self.assertNotIn("limit", source["templates"]["oscar_award_winner"])
 
+    def test_oscar_nominees_use_latest_ballot(self) -> None:
+        """Include nominees and winners across categories for one ceremony."""
+        source = self.yaml.load((self.root / "scheduled/oscars.yml").read_text())
+        dynamic = source["dynamic_collections"]["Oscars Nominees"]
+        self.assertIs(dynamic["sync"], True)
+        self.assertEqual(
+            dynamic["data"],
+            {"event_id": "ev0000003", "starting": "latest", "ending": "latest"},
+        )
+        self.assertEqual(dynamic["title_format"], "Oscars Nominees <<key_name>>")
+        template = source["templates"][dynamic["template"]]
+        self.assertEqual(template["schedule"], "range(01/01-04/01)")
+        self.assertIs(template["imdb_award"]["winning"], False)
+        award = dict(template["imdb_award"])
+        self.assertEqual(award["event_year"], "<<key>>")
+        award["event_year"] = ["2026"]
+        award["award_filter"] = []
+        self.assertNotIn("category_filter", award)
+        award["category_filter"] = []
+
+        imdb = importlib.import_module("modules.imdb")
+        client = imdb.IMDb.__new__(imdb.IMDb)
+        client._git_events_validation = {"ev0000003": {"years": ["2026", "2025"]}}
+        client.get_event_data = Mock(
+            return_value={
+                "oscar": {
+                    "best motion picture of the year": {
+                        "winner": ["tt0000001"],
+                        "nominee": ["tt0000001", "tt0000002"],
+                    },
+                    "best achievement in directing": {
+                        "winner": ["tt0000003"],
+                        "nominee": ["tt0000003"],
+                    },
+                },
+            },
+        )
+        self.assertEqual(client._award(award), ["tt0000001", "tt0000002", "tt0000003"])
+        client.get_event_data.assert_called_once_with("ev0000003", "2026")
+
     def test_emmys_stay_available_between_weekly_runs(self) -> None:
         """Override TV-wide scheduled deletion without changing movie award seasons."""
         source = self.yaml.load((self.root / "scheduled/emmy-awards.yml").read_text())
