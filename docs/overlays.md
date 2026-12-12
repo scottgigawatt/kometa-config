@@ -18,7 +18,7 @@ Movie backgrounds, chart ribbons, TV status ribbons, provider fallbacks, and oth
 
 Provider aliases map upstream keys to local graphics. Categories without matching artwork are disabled; resolution and provider definitions specify fallback badges where available.
 
-Provider graphics share the upper-left corner. Later files layer above earlier files, so ordering is intentional. Read [Kometa's overlay ordering and groups](https://kometa.wiki/en/latest/files/overlays/) before changing precedence.
+Shows tagged with the Tubi network can use a text badge in place of the generic Plex corner. Provider graphics share the upper-left corner. Later files layer above earlier files, so ordering is intentional. Read [Kometa's overlay ordering and groups](https://kometa.wiki/en/latest/files/overlays/) before changing precedence.
 
 ## Interpret missing badges
 
