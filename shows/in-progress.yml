@@ -26,7 +26,7 @@ collections:
       sort_by: viewed.desc
       all:
         unplayed_episodes: true
-        episode_plays.gt: 0
+        plays.gt: 0
     template:
       - name: shared
     collection_filtering: user
