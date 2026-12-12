@@ -40,9 +40,15 @@ This definition works with local Plex item keys, including unmatched movies. It 
 
 Seasonal movies disable Radarr additions, searches, upgrades, and monitoring changes. Existing Radarr entries and queued downloads remain untouched.
 
-## Award winners
+## Movie pre-rolls
 
-[Critics Choice](../scheduled/critics-choice.yml), [Oscars](../scheduled/oscars.yml), [Golden Globes](../scheduled/golden-globes.yml), and [Emmys](../scheduled/emmy-awards.yml) select winners from six ceremonies using Kometa's validated IMDb award-year data. Premiere year does not determine the ceremony. Nominees are excluded; future ceremonies must be validated before selection. Source defines all-time categories and their historical names.
+[Pre-roll definitions](../movies/seasonal-pre-rolls.yml) update Plex's server-wide pre-roll setting. During the regular rotation, Plex picks randomly from separate weekday and weekend pools using the existing clips. Seasonal pre-rolls take priority on their scheduled dates.
+
+## Awards
+
+[Critics Choice](../scheduled/critics-choice.yml), [Oscars](../scheduled/oscars.yml), [Golden Globes](../scheduled/golden-globes.yml), and [Emmys](../scheduled/emmy-awards.yml) select winners from six ceremonies using Kometa's validated IMDb award-year data. Premiere year does not determine the ceremony. Winner collections exclude other nominees. Kometa's IMDb award index controls which ceremonies are available. Source defines all-time categories and their historical names.
+
+The Oscars Nominees shelf includes films nominated across categories, including eventual winners. Its title shows the latest indexed ceremony year.
 
 Movie awards refresh January through April 1. Emmys refresh Mondays and remain available year-round. New ceremony results depend on upstream data updates.
 
