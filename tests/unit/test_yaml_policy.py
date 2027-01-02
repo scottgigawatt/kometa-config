@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 #
-# Copyright 2025-2026 Scott Gigawatt
+# Copyright 2025-2027 Scott Gigawatt
 #
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -43,7 +43,7 @@ class YamlPolicyTests(unittest.TestCase):
         for path in paths:
             with self.subTest(path=path.relative_to(self.root)):
                 header = "\n".join(path.read_text().splitlines()[:10])
-                self.assertIn("Copyright 2025-2026 Scott Gigawatt", header)
+                self.assertIn("Copyright 2025-2027 Scott Gigawatt", header)
                 self.assertIn("SPDX-License-Identifier: Apache-2.0", header)
                 self.assertIn(f"# {path.name}:", header)
 
